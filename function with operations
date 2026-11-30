@@ -1,0 +1,53 @@
+def add(a,b):
+    return a+b
+def sub(c,d):
+    return c-d
+def mul(e,f):
+    return e*f
+def div(g,h):
+    return g/h
+print("================")
+print("1. To PERFORM ADDITION")
+print("2. To PERFORM SUBTRACTION")
+print("3. To PERFORM MULTIPLICATION")
+print("4. To PERFORM DIVISION")
+print("5. EXIT")
+print("================")
+while(1):
+    choice = int(input("enter your choice:"))
+
+    if choice == 1:
+        a=int(input("enter the 1st value:"))
+        b=int(input("enter the 2nd value:"))
+        print("Addition =", add(a,b))
+
+    elif choice == 2:
+        c=int(input("enter the 1st value:"))
+        d=int(input("enter the 2nd value:"))
+        print("Subtraction =", sub(c,d))
+
+    elif choice ==3:
+        e=int(input("enter the 1st value:"))
+        f=int(input("enter the 2nd value:"))
+        print("Multiplication =", mul(e,f))
+
+    elif choice ==4:
+        g=int(input("enter the 1st value:"))
+        h=int(input("enter the 2nd value:"))
+
+        if h !=0:
+             print("Division =", div(g,h))
+        else:
+            print("Division by zero is not possible")
+
+    elif choice ==5:
+        print("Excited")
+        break
+    else:
+        print("wrong choice")
+            
+       
+        
+        
+        
+    
