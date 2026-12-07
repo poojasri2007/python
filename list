@@ -1,0 +1,28 @@
+a = [[1,2,3], [5,3,4], [8,4,6]]
+b = [[1,8], [7,8], [9,2]]
+
+p = len(a)
+q = len(a[0])
+t = len(b)
+r = len(b[0])
+
+if q != t:
+    print("Error! Matrix sizes are not compatible")
+    quit()
+
+c = []
+
+for row in range(p):
+    curr_row = []
+    for col in range(r):
+        curr_row.append(0)
+    c.append(curr_row)
+
+for i in range(p):
+    for j in range(r):
+        c_val = 0
+        for k in range(q):
+            c_val += a[i][k] * b[k][j]
+        c[i][j] = c_val
+
+print(c)
